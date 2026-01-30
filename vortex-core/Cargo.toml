@@ -1,0 +1,21 @@
+[package]
+name = "vortex-core"
+description = "Raw io_uring engine with SQ/CQ handling"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = { workspace = true }
+memmap2 = { workspace = true }
+vortex-buffer = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[features]
+default = []
+# Enable integration tests that require Linux
+integration = []

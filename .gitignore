@@ -1,0 +1,43 @@
+# Generated files
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+
+# Debug
+*.dSYM/
+*.pdb
+
+# Profiling
+perf.data
+perf.data.old
+flamegraph.svg
+jeprof.out.*
+
+# Benchmark results
+*.bench.json
+results/
+
+# Editor backup files
+*.bak
+*.orig
+
+# Environment
+.env
+.env.local

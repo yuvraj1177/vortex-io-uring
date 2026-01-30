@@ -1,0 +1,24 @@
+[package]
+name = "vortex-bench"
+description = "Latency and PPS benchmarks for VORTEX"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = { workspace = true }
+hdrhistogram = { workspace = true }
+vortex-buffer = { workspace = true }
+vortex-core = { workspace = true }
+vortex-net = { workspace = true }
+vortex-runtime = { workspace = true }
+tracing = { workspace = true }
+clap = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[[bin]]
+name = "vortex-bench"
+path = "src/main.rs"

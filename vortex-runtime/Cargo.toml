@@ -1,0 +1,18 @@
+[package]
+name = "vortex-runtime"
+description = "Thread-per-core executor with CPU pinning"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = { workspace = true }
+crossbeam-utils = { workspace = true }
+vortex-buffer = { workspace = true }
+vortex-core = { workspace = true }
+vortex-net = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }

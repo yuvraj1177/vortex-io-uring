@@ -1,0 +1,14 @@
+[package]
+name = "vortex-buffer"
+description = "Zero-copy buffer pool with io_uring registration support"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = { workspace = true }
+crossbeam-utils = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }

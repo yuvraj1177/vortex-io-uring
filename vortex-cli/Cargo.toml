@@ -1,0 +1,23 @@
+[package]
+name = "vortex-cli"
+description = "Runtime stats and monitoring CLI for VORTEX"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = { workspace = true }
+hdrhistogram = { workspace = true }
+vortex-buffer = { workspace = true }
+vortex-core = { workspace = true }
+vortex-net = { workspace = true }
+vortex-runtime = { workspace = true }
+vortex-bench = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[[bin]]
+name = "vortex"
+path = "src/main.rs"

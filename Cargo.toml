@@ -1,0 +1,56 @@
+[workspace]
+resolver = "2"
+members = [
+    "vortex-buffer",
+    "vortex-core",
+    "vortex-net",
+    "vortex-runtime",
+    "vortex-bench",
+    "vortex-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["VORTEX Team"]
+license = "MIT OR Apache-2.0"
+rust-version = "1.75"
+
+[workspace.dependencies]
+# Core dependencies
+libc = "0.2"
+memmap2 = "0.9"
+crossbeam-utils = "0.8"
+hdrhistogram = "7.5"
+
+# Internal crates
+vortex-buffer = { path = "vortex-buffer" }
+vortex-core = { path = "vortex-core" }
+vortex-net = { path = "vortex-net" }
+vortex-runtime = { path = "vortex-runtime" }
+vortex-bench = { path = "vortex-bench" }
+
+# CLI dependencies
+clap = { version = "4.4", features = ["derive"] }
+
+# Benchmarking
+criterion = { version = "0.5", features = ["html_reports"] }
+
+# Development
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+opt-level = 3
+debug = false
+
+[profile.release-with-debug]
+inherits = "release"
+debug = true
+
+[profile.bench]
+inherits = "release"
+debug = true

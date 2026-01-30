@@ -1,0 +1,12 @@
+[package]
+name = "vortex-net"
+description = "UDP socket setup and NIC binding for zero-copy networking"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = { workspace = true }
+vortex-buffer = { workspace = true }
+tracing = { workspace = true }
